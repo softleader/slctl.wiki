@@ -54,15 +54,15 @@ Plugin 本身沒有撰寫的語言限制, slctl 推薦並預設產生 golang 的
 
 slctl 已內含了幾種語言的範本, 使用 `--lang` 來指定產生語言範本
 
-	```sh
-	$ slctl plugin create foo --lang java
-	```
+```sh
+$ slctl plugin create foo --lang java
+```
 
 使用 `plugin create langs` 列出所有內含的範本語言
 
-	```sh
-	$ slctl plugin create langs
-	```
+```sh
+$ slctl plugin create langs
+```
 
 ## Environment Variables
 
