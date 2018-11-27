@@ -32,7 +32,21 @@ $ slctl plugin install github.com/softleader/slctl-whereis --tag v1.0
 
 ## Building Plugins
 
-TODO 
+Plugin 的根目錄下必須有一份 `metadata.yaml` 檔案來描述該 Plugin 的相關資訊, 包含:
+
+```
+name: foo
+version: 0.1.0
+usage: foo
+description: The foo plugin
+command: $SL_PLUGIN_DIR/foo
+```
+
+- *name* - 從 `slctl` 執行的 subcommand, 如 `foo` 即代表將使用 `slctl foo` 來執行
+- *version* - 版本
+- *usage* - 顯示在 `slctl --help` 的說明, 應以一句話簡短說明
+- *description* - 顯示在 `slctl plugin list` 的說明
+- *command* - `slctl` 執行 plugin 的 command
 
 ## Environment Variables
 
