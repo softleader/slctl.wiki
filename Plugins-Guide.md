@@ -36,7 +36,7 @@ Plugin 也可以是一個 GitHub repo, 傳入 `github.com/OWNER/REPO`, slctl 會
 $ slctl plugin install github.com/softleader/slctl-whereis
 ```
 
-也可以傳入 `--tag` 來指定 release 版本
+傳入 `--tag` 可以指定 release 版本
 
 ```sh
 $ slctl plugin install github.com/softleader/slctl-whereis --tag v1.0
