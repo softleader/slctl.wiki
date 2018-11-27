@@ -42,7 +42,7 @@ description: The foo plugin
 command: $SL_PLUGIN_DIR/foo
 ```
 
-- *name* - 從 `slctl` 執行的 subcommand, 如 `foo` 即代表將使用 `slctl foo` 來執行, name 不可跟 slctl 本身的 subcommand 或任何其他 plugin 重複
+- *name* - 從 `slctl` 執行的 subcommand, 如 `foo` 即代表將使用 `slctl foo` 來執行, name 不可跟 slctl 本身第一層或任何其他 plugin 重複, 亦必須符合 regex 驗證: `[\w\d_-]+`
 - *version* - 版本
 - *usage* - 顯示在 `slctl --help` 的說明, 應以一句話簡短說明
 - *description* - 顯示在 `slctl plugin list` 的說明
