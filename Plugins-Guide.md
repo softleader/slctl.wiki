@@ -30,13 +30,15 @@ $ slctl plugin install http://some-host/some-plugin-archive.zip
 
 ### GitHub Repo
 
-透過指定 `github.com/<GITHUB_USER>/<GITHUB_REPO>`, slctl 會自動收尋最後一版的 Release, 並找出符合當前 OS 的壓縮檔, 也可以傳入 `--tag` 來指定 release 版本, 當找不到符合當前 OS 的壓縮檔時, 會下載第一個壓縮檔
+透過指定 `github.com/<OWNER>/<REPO>`, slctl 會自動收尋最後一版的 Release, 並找出符合當前 OS 的壓縮檔 (當找不到符合當前 OS 的壓縮檔時, 會下載第一個壓縮檔)
 
 ```sh
-# fetching the latest published release 
 $ slctl plugin install github.com/softleader/slctl-whereis
+```
 
-# fetching the release with the specified tag
+也可以傳入 `--tag` 來指定 release 版本
+
+```sh
 $ slctl plugin install github.com/softleader/slctl-whereis --tag v1.0
 ```
 
