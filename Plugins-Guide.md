@@ -4,15 +4,13 @@ Slctl 有完整的 plugin 系統以延伸開發更多的功能, 包含許多優�
 2. 不限制撰寫的語言
 3. 取得 slctl 本身的[使用者設定](#environment-variables), 如 GitHub Access Token
 
-Slctl 會將 Plugin 安裝在 `$(slctl home)/plugins` 中
-
 ## Stateless Plugins
 
 Slctl 建議將 Plugin 設計為 Stateless, 也就本身無狀態的. 若需要儲存資料或狀態, 則必須考慮到日後升級 Plugin 時的資料轉移.
 
 ## Installing a Plugin
 
-Plugin 可以透過指令 `$ slctl plugin install <source>` 來安裝, *source* 支援以下幾種:
+Plugin 可以透過指令 `$ slctl plugin install <source>` 來安裝至 `$(slctl home)/plugins` 中, *source* 支援以下幾種:
 
 - 從本機上的目錄安裝
 
