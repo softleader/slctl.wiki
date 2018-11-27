@@ -10,7 +10,7 @@ Slctl 建議將 Plugin 設計為 Stateless, 也就本身無狀態的. 若需要�
 
 ## Installing a Plugin
 
-Plugin 可以透過指令 `$ slctl plugin install <SOURCE>` 來安裝, *SOURCE* 支援以下幾種:
+Plugin 可以透過指令 `$ slctl plugin install SOURCE` 來安裝, *SOURCE* 支援以下幾種:
 
 ### Local
 
@@ -30,7 +30,7 @@ $ slctl plugin install http://some-host/some-plugin-archive.zip
 
 ### GitHub Repo
 
-透過指定 `github.com/<OWNER>/<REPO>`, slctl 會自動收尋最後一版的 Release, 並找出符合當前 OS 的壓縮檔 (當找不到符合當前 OS 的壓縮檔時, 會下載第一個壓縮檔)
+透過指定 `github.com/OWNER/REPO`, slctl 會自動收尋最後一版的 Release, 並找出符合當前 OS 的壓縮檔 (當找不到符合當前 OS 的壓縮檔時, 會下載第一個壓縮檔)
 
 ```sh
 $ slctl plugin install github.com/softleader/slctl-whereis
