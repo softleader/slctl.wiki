@@ -8,28 +8,6 @@ Slctl 有完整的 plugin 系統以延伸開發更多的功能, 包含許多優�
 
 Slctl 建議將 Plugin 設計為 Stateless, 也就本身無狀態的. 若需要儲存資料或狀態, 則必須考慮到日後升級 Plugin 時的資料轉移.
 
-## Installing a Plugin
-
-Plugin 可以透過指令 `$ slctl plugin install <SOURCE>` 來安裝, Plugin 會被安裝在 `$(slctl home)/plugins` 中, *SOURCE* 支援以下幾種:
-
-- 從本機上的目錄安裝
-
-```sh
-$ slctl plugin install /path/to/plugin/dir
-```
-
-- 從一個含 Plugin 檔案的網址安裝
-
-```sh
-$ slctl plugin install http://some-url/some-plugin-archive.zip
-```
-
-- 從 GitHub Repo 安裝, slctl 會自動收尋最後 release 版本, 亦可透過 `--tag` 指定特定 tag 來安裝
-
-```sh
-$ slctl plugin install github.com/softleader/slctl-whereis --tag v1.0
-```
-
 ## Building Plugins
 
 Plugin 的根目錄下必須有一份 `metadata.yaml` 檔案來描述該 Plugin 的相關資訊, 包含:
