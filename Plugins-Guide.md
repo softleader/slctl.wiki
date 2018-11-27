@@ -10,7 +10,7 @@ Slctl 建議將 Plugin 設計為 Stateless, 也就本身無狀態的. 若需要�
 
 ## Installing a Plugin
 
-Plugin 可以透過指令 `$ slctl plugin install <source>` 來安裝至 `$(slctl home)/plugins` 中, *source* 支援以下幾種:
+Plugin 可以透過指令 `$ slctl plugin install <SOURCE>` 來安裝, Plugin 會被安裝在 `$(slctl home)/plugins` 中, *SOURCE* 支援以下幾種:
 
 - 從本機上的目錄安裝
 
@@ -47,6 +47,22 @@ command: $SL_PLUGIN_DIR/foo
 - *usage* - 顯示在 `slctl --help` 的說明, 應以一句話簡短說明
 - *description* - 顯示在 `slctl plugin list` 的說明
 - *command* - `slctl` 執行 plugin 的時使用到的指令
+
+### Plugin Templates
+
+Plugin 本身沒有撰寫的語言限制, slctl 推薦並預設產生 golang 的範本, 選擇不同撰寫語言時, 需注意該語言本身的限制: 如執行 java plugin 的 runtime 必須有 JVM
+
+slctl 已內含了幾種語言的範本, 使用 `--lang` 來指定產生語言範本
+
+	```sh
+	$ slctl plugin create foo --lang java
+	```
+
+使用 `plugin create langs` 列出所有內含的範本語言
+
+	```sh
+	$ slctl plugin create langs
+	```
 
 ## Environment Variables
 
