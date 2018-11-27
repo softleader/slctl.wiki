@@ -30,7 +30,7 @@ $ slctl plugin install http://some-host/some-plugin-archive.zip
 
 ### GitHub Repo
 
-透過指定 `github.com/OWNER/REPO`, slctl 會自動收尋最後一版的 Release, 並找出符合當前 OS 的壓縮檔 (當找不到符合當前 OS 的壓縮檔時, 會下載第一個壓縮檔)
+Plugin 也可以是一個 GitHub repo, 傳入 `github.com/OWNER/REPO`, slctl 會自動收尋最後一版的 release, 並嘗試找出含有當前 OS 名稱的壓縮檔, 當找不到時會改下載第一個壓縮檔來安裝
 
 ```sh
 $ slctl plugin install github.com/softleader/slctl-whereis
