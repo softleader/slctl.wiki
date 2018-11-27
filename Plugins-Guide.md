@@ -15,7 +15,7 @@ Plugin 可以透過指令 `$ slctl plugin install <SOURCE>` 來安裝, Plugin �
 - 從本機上的目錄安裝
 
 ```sh
-$ slctl plugin install /path/to/local/plugin/dir
+$ slctl plugin install /path/to/plugin/dir
 ```
 
 - 從一個含 Plugin 檔案的網址安裝
