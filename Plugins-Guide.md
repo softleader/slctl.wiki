@@ -8,7 +8,7 @@ Slctl 有完整的 plugin 系統以延伸開發更多的功能, 包含許多優�
 
 Slctl 建議將 Plugin 設計為 Stateless, 也就本身無狀態的. 若需要儲存資料或狀態, 則必須考慮到日後升級 Plugin 時的資料轉移.
 
-### Installing a Plugin
+## Installing a Plugin
 
 Plugin 可以透過指令 `$ slctl plugin install <SOURCE>` 來安裝, Plugin 會被安裝在 `$(slctl home)/plugins` 中, *SOURCE* 支援以下幾種:
 
