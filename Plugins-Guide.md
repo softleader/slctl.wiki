@@ -10,23 +10,33 @@ Slctl 建議將 Plugin 設計為 Stateless, 也就本身無狀態的. 若需要�
 
 ## Installing a Plugin
 
-Plugin 可以透過指令 `$ slctl plugin install <SOURCE>` 來安裝, Plugin 會被安裝在 `$(slctl home)/plugins` 中, *SOURCE* 支援以下幾種:
+Plugin 可以透過指令 `$ slctl plugin install <SOURCE>` 來安裝, *SOURCE* 支援以下幾種:
 
-- 從本機上的目錄安裝
+### Local
+
+Plugin 可以是已存在本機上的任何目錄中, 透過給予絕對或相對路徑來安裝
 
 ```sh
 $ slctl plugin install /path/to/plugin/dir
 ```
 
-- 從一個含 Plugin 檔案的網址安裝
+### Http Archive 
+
+Plugin 的壓縮檔在網路上, 透過網址來安裝, 壓縮檔支援: *.zip*, *.tar*, *.tar.gz*, *.tgz*, *.tar.bz2*, *.tbz2*, *.tar.xz*, *.txz*, *.tar.lz4*, *.tlz4*, *.tar.sz*, *.tsz*, *.rar*, *.bz2*, *.gz*, *.lz4*, *.sz*, *.xz*
 
 ```sh
-$ slctl plugin install http://some-url/some-plugin-archive.zip
+$ slctl plugin install http://some-host/some-plugin-archive.zip
 ```
 
-- 從 GitHub Repo 安裝, slctl 會自動收尋最後 release 版本, 亦可透過 `--tag` 指定特定 tag 來安裝
+### GitHub Repo
+
+透過指定 `github.com/<GITHUB_USER>/<GITHUB_REPO>`, slctl 會自動收尋最後一版的 Release, 並找出符合當前 OS 的壓縮檔, 也可以傳入 `--tag` 來指定 release 版本, 當找不到符合當前 OS 的壓縮檔時, 會下載第一個壓縮檔
 
 ```sh
+# fetching the latest published release 
+$ slctl plugin install github.com/softleader/slctl-whereis
+
+# fetching the release with the specified tag
 $ slctl plugin install github.com/softleader/slctl-whereis --tag v1.0
 ```
 
