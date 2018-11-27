@@ -46,7 +46,7 @@ command: $SL_PLUGIN_DIR/foo
 - *version* - 版本
 - *usage* - 顯示在 `slctl --help` 的說明, 應以一句話簡短說明
 - *description* - 顯示在 `slctl plugin list` 的說明
-- *command* - `slctl` 執行 plugin 的 command
+- *command* - `slctl` 執行 plugin 的時使用到的指令
 
 ## Environment Variables
 
