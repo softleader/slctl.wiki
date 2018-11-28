@@ -66,9 +66,7 @@ hook:
   platform: []
 ignoreglobalflags: false
 github:
-  scopes:
-  - read:org
-  - user
+  scopes: []
 ```
 
 - *name* - 從 `slctl` 執行的 subcommand, 如 `foo` 即代表將使用 `slctl foo` 來執行, *name* 不可跟 `slctl` 第一層 command 或任何其他 plugin name 重複, *name* 也必須符正規式驗證: `^[\w\d_-]+$`
@@ -78,7 +76,7 @@ github:
 - *exec* - `slctl` 執行 plugin 時的指令, 如果有定義 platform 且符合 runtime 環境, 會優先選擇 platform 的 command 執行
 - *hook* - 安裝好 plugin 後要執行的指令, 通常用來配置環境使用, 如果有定義 platform 且符合 runtime 環境, 會優先選擇 platform 的 command 執行
 - *ignoreglobalflags* - 執行 plugin 時忽略 [Global Flags](#global-flags)
-- *github.scopes* - plugin 需要的 token 權限, slctl 會自動的補齊不足的權限
+- *github.scopes* - plugin 需要的 token 權限, slctl 會自動的補齊不足的權限, 執行 `$ slctl init scopes` 可查詢 slctl 預設要求的權限列表
 
 ### Plugin Templates
 
