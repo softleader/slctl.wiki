@@ -56,7 +56,7 @@ ignoreGlobalFlags: false
 ```
 
 - *name* - 從 `slctl` 執行的 subcommand, 如 `foo` 即代表將使用 `slctl foo` 來執行, *name* 不可跟 `slctl` 第一層 command 或任何其他 plugin name 重複, *name* 也必須符正規式驗證: `^[\w\d_-]+$`
-- *version* - 版本
+- *version* - 必須是符合 [Semantic Versioning 2](https://semver.org/) 規格的版本號
 - *usage* - 顯示在 `slctl --help` 的說明, 應以一句話簡短說明
 - *description* - 顯示在 `slctl plugin list` 的說明
 - *command* - `slctl` 執行 plugin 的時使用到的指令
