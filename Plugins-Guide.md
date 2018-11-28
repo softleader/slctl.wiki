@@ -76,7 +76,7 @@ github:
 - *exec* - `slctl` 執行 plugin 時的指令, 如果有定義 platform 且符合 runtime 環境, 會優先選擇 platform 的 command 執行
 - *hook* - 安裝好 plugin 後要執行的指令, 通常用來配置環境使用, 如果有定義 platform 且符合 runtime 環境, 會優先選擇 platform 的 command 執行
 - *ignoreglobalflags* - 執行 plugin 時忽略 [Global Flags](#global-flags)
-- *github.scopes* - plugin 需要的 token 權限, slctl 會自動的補齊不足的權限, 執行 `$ slctl init scopes` 可查詢 slctl 預設要求的權限列表
+- *github.scopes* - plugin 需要的 token 權限, slctl 會自動的補齊不足的權限, 執行 `$ slctl init scopes` 可查詢 slctl 預設要求的權限清單
 
 ### Plugin Templates
 
