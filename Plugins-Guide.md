@@ -12,15 +12,15 @@ Slctl 建議將 Plugin 設計為 Stateless, 也就本身無狀態的. 若需要�
 
 Plugin 可以透過指令 `$ slctl plugin install SOURCE` 來安裝, *SOURCE* 支援以下幾種:
 
-### Local Dir
+### Local Reference
 
-Plugin 可以是本機上的任何目錄中, 透過給予絕對或相對路徑來安裝
+Plugin 可以是本機上的任何目錄, 透過給予絕對或相對路徑來安裝
 
 ```sh
 $ slctl plugin install /path/to/plugin-dir/
 ```
 
-### Archive 
+### Archive
 
 Plugin 也可以是來自於網路上或在本機中壓縮檔, 透過給予網址或路徑來安裝, 格式支援: *.zip*, *.tar*, *.tar.gz*, *.tgz*, *.tar.bz2*, *.tbz2*, *.tar.xz*, *.txz*, *.tar.lz4*, *.tlz4*, *.tar.sz*, *.tsz*, *.rar*, *.bz2*, *.gz*, *.lz4*, *.sz*, *.xz*
 
