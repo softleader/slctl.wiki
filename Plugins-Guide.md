@@ -39,7 +39,7 @@ $ slctl plugin install github.com/softleader/slctl-whereis
 傳入 `--tag` 可以指定 release 版本
 
 ```sh
-$ slctl plugin install github.com/softleader/slctl-whereis --tag v1.0
+$ slctl plugin install github.com/softleader/slctl-whereis --tag v1.0.0
 ```
 
 ## Building Plugins
