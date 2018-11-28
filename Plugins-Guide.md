@@ -52,16 +52,33 @@ name: foo
 version: 0.1.0
 usage: foo
 description: The foo plugin
-command: $SL_PLUGIN_DIR/foo
-ignoreGlobalFlags: false
+exec:
+  command: $SL_BIN
+  platform:
+  - os: darwin
+    arch: ""
+    command: $SL_BIN
+  - os: windows
+    arch: ""
+    command: $SL_BIN
+hook:
+  command: echo hello foo
+  platform: []
+ignoreglobalflags: false
+github:
+  scopes:
+  - read:org
+  - user
 ```
 
 - *name* - 從 `slctl` 執行的 subcommand, 如 `foo` 即代表將使用 `slctl foo` 來執行, *name* 不可跟 `slctl` 第一層 command 或任何其他 plugin name 重複, *name* 也必須符正規式驗證: `^[\w\d_-]+$`
 - *version* - 必須是符合 [Semantic Versioning 2](https://semver.org/) 規格的版本號
 - *usage* - 顯示在 `slctl --help` 的說明, 應以一句話簡短說明
 - *description* - 顯示在 `slctl plugin list` 的說明
-- *command* - `slctl` 執行 plugin 的時使用到的指令
-- *ignoreGlobalFlags* - 忽略[Global Flags](#global-flags)
+- *exec* - `slctl` 執行 plugin 時的指令, 如果有定義 platform 且符合 runtime 環境, 會優先選擇 platform 的 command 執行
+- *hook* - 安裝好 plugin 後要執行的指令, 通常用來配置環境使用, 如果有定義 platform 且符合 runtime 環境, 會優先選擇 platform 的 command 執行
+- *ignoreglobalflags* - 執行 plugin 時忽略 [Global Flags](#global-flags)
+- *github.scopes* - plugin 需要的 token 權限, slctl 會自動的補齊不足的權限
 
 ### Plugin Templates
 
