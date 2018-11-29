@@ -40,13 +40,13 @@ $ slctl plugin install github.com/softleader/slctl-whereis
 傳入 `--tag` 可以指定 release 版本
 
 ```sh
-$ slctl plugin install github.com/softleader/slctl-whereis --tag v1.0.0
+$ slctl plugin install github.com/softleader/slctl-whereis --tag 1.0.0
 ```
 
 傳入 '--tag' 及 '--asset' 可以指定 release 版本以及要下載第幾個 asset 檔案 (從 0 開始) 來安裝
 
 ```sh
-$ slctl plugin install github.com/softleader/slctl-whereis --tag v1.0.0 --asset 2
+$ slctl plugin install github.com/softleader/slctl-whereis --tag 1.0.0 --asset 2
 ```
 
 ## Building Plugins
