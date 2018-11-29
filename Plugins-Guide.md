@@ -43,6 +43,12 @@ $ slctl plugin install github.com/softleader/slctl-whereis
 $ slctl plugin install github.com/softleader/slctl-whereis --tag v1.0.0
 ```
 
+傳入 '--tag' 及 '--asset' 可以指定 release 版本以及要下載第幾個 asset 檔案 (從 0 開始) 來安裝
+
+```sh
+$ slctl plugin install github.com/softleader/slctl-whereis --tag v1.0.0 --asset 2
+```
+
 ## Building Plugins
 
 Plugin 的根目錄下必須有一份 `metadata.yaml` 檔案來描述該 Plugin 的相關資訊, 包含:
