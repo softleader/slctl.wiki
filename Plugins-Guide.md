@@ -81,7 +81,7 @@ github:
 - *description* - 顯示在 `slctl plugin list` 的說明
 - *exec* - 執行 plugin 時的指令, 如果有定義 platform 且符合 runtime 環境, 會優先選擇 platform 的 command 執行
 - *hook* - 安裝好 plugin 後要執行的指令, 通常用來配置環境使用, 如果有定義 platform 且符合 runtime 環境, 會優先選擇 platform 的 command 執行
-- *ignoreglobalflags* - 執行 plugin 時忽略 [Global Flags](#global-flags)
+- *ignoreGlobalFlags* - 執行 plugin 時忽略 [Global Flags](#global-flags)
 - *github.scopes* - plugin 需要的 token 權限, slctl 會自動的補齊不足的權限, 執行 `slctl init scopes` 可查詢 slctl 預設要求的權限清單
 
 > Os 及 Arch 可參考: [Golang environment variables](https://golang.org/doc/install/source#environment)
@@ -110,7 +110,7 @@ Slctl 在執行 plugin 時, 會將以下環境變數設置到系統變數中, �
 - *java* - `System.getenv("SL_TOKEN")`
 - *nodejs* - `process.env.SL_TOKEN`
 
-這些變數有個共同點都是 *SL_* 開頭, 你可以透過 `plugin evns` 查看一共有多少變數可以使用
+這些變數有個共同點都是 *SL_* 開頭, 可以透過 `plugin evns` 查看一共有多少變數可以使用
 
 ```sh
 $ slctl plugin envs
@@ -127,4 +127,14 @@ SL_BIN
 
 ## Global Flags
 
-TODO
+執行 plugin 時, global flags 會被 slctl 擷取掉而 *不會* 傳給 plugin, 可以透過 `plugin flags` 查看一共有哪些 global flags:
+
+```sh
+$ slctl plugin flags
+--home
+--offline
+--verbose
+-v
+```
+
+若將 `metadata.yaml` 中的 `ignoreGlobalFlags` 設為 true, 則 slctl 不會做任何的截取而是將 flags 完整的傳入 plugin 中
