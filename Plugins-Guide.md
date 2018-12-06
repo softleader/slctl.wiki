@@ -110,7 +110,7 @@ Slctl 在執行 plugin 時, 會將以下環境變數設置到系統變數中, �
 - *java* - `System.getenv("SL_TOKEN")`
 - *nodejs* - `process.env.SL_TOKEN`
 
-這些變數有個共同點都是 *SL_* 開頭, 可以透過 `plugin evns` 查看一共有多少變數可以使用
+這些變數有個共同點都是 *SL_* 開頭, 可以透過 `plugin evns` 查看變數清單:
 
 ```sh
 $ slctl plugin envs
@@ -127,7 +127,7 @@ SL_BIN
 
 ## Global Flags
 
-執行 plugin 時, global flags 會被 slctl 擷取掉而 *不會* 傳給 plugin, 可以透過 `plugin flags` 查看一共有哪些 global flags:
+執行 plugin 時, global flags 會被 slctl 擷取掉而 *不會* 傳給 plugin, 可以透過 `plugin flags` 查看 flags 清單:
 
 ```sh
 $ slctl plugin flags
