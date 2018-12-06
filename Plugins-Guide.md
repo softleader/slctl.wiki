@@ -108,7 +108,7 @@ nodejs
 
 ## Environment Variables
 
-Slctl 在執行 plugin 時, 會將以下環境變數設置到系統變數中, 不同語言的 plugin 都可以從中取出:
+Slctl 在執行 plugin 時, 會將以下環境變數設置到系統變數中, 讓不同語言的 plugin 都可以從中取出:
 
 - *golang* - `os.LookupEnv("SL_TOKEN")` 
 - *java* - `System.getenv("SL_TOKEN")`
