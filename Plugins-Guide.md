@@ -135,6 +135,7 @@ $ slctl plugin flags
 --offline
 --verbose
 -v
+...
 ```
 
 若將 `metadata.yaml` 中的 `ignoreGlobalFlags` 設為 true, 則 slctl 不會做任何的截取而是將 flags 完整的傳入 plugin 中
