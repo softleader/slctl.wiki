@@ -100,6 +100,10 @@ $ slctl plugin create foo --lang java
 
 ```sh
 $ slctl plugin create langs
+golang
+java
+nodejs
+...
 ```
 
 ## Environment Variables
