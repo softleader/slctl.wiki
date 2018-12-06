@@ -70,7 +70,7 @@ exec:
 hook:
   command: echo hello foo
   platform: []
-ignoreglobalflags: false
+ignoreGlobalFlags: false
 github:
   scopes: []
 ```
