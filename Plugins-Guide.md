@@ -104,7 +104,11 @@ $ slctl plugin create langs
 
 ## Environment Variables
 
-TODO
+Slctl 在執行 plugin 時, 會將以下環境變數設置到系統變數中, 不同語言的 plugin 都可以從中取出, 如 golang 的`os.LookupEnv("SL_TOKEN")` 或 java 的 `System.getenv(String name)`, 這些變數有個共同點都是 *SL_* 開頭, 你可以透過 `plugin evns` 查看一共有多少變數可以使用
+
+```sh
+$ slctl plugin envs
+```
 
 ## Global Flags
 
