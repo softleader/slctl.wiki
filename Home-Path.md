@@ -1,4 +1,17 @@
-# Set environment variables
+Slctl 的 Home 預設讀取系統變數 `SL_HOME`, 請參考 [Set environment variables](#set-environment-variables) 設定系統變數, 若沒設定則使用當前使用者目錄下的 *.sl*, 也就是 `~/.sl`, 可以使用 `slctl home` 查看
+
+```sh
+$ slctl home
+/Users/matt/.sl
+```
+在執行任何 slctl command 時如果帶著 `--home` 可在該次 command 中 overrides 預設的 home path
+
+```sl
+$ slctl home --home /some/where/else
+/some/where/else
+```
+
+## Set environment variables
 
 > [Environment variables](http://en.wikipedia.org/wiki/Environment_variable) are a set of dynamic named values that can affect the way running processes will behave on a computer.
 
