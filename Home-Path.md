@@ -12,6 +12,8 @@ $ slctl home --home /some/where/else
 /some/where/else
 ```
 
+> home path 不允許包含任何空白, 會在 `slctl init` 時做檢查
+
 ## Set environment variables
 
 > [Environment variables](http://en.wikipedia.org/wiki/Environment_variable) are a set of dynamic named values that can affect the way running processes will behave on a computer.
