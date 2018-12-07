@@ -4,6 +4,7 @@ Slctl 的 Home 預設讀取系統變數 `SL_HOME`, 請參考 [Set environment va
 $ slctl home
 /Users/matt/.sl
 ```
+
 在執行任何 slctl command 時如果帶著 `--home` 可在該次 command 中 overrides 預設的 home path
 
 ```sl
