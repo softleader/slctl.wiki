@@ -49,6 +49,12 @@ $ slctl plugin install github.com/softleader/slctl-whereis --tag 1.0.0
 $ slctl plugin install github.com/softleader/slctl-whereis --tag 1.0.0 --asset 2
 ```
 
+傳入 '--rm' 在 install 時自動刪除已存在的 plugin
+
+```sh
+$ slctl plugin install github.com/softleader/slctl-whereis --rm
+```
+
 ## Building Plugins
 
 Plugin 的根目錄下必須有一份 `metadata.yaml` 檔案來描述該 Plugin 的相關資訊, 包含:
