@@ -49,10 +49,10 @@ $ slctl plugin install github.com/softleader/slctl-whereis --tag 1.0.0
 $ slctl plugin install github.com/softleader/slctl-whereis --tag 1.0.0 --asset 2
 ```
 
-傳入 `--rm` 在 install 時自動刪除已存在的 plugin
+傳入 `--force` 在 install 時自動刪除已存在的 plugin
 
 ```sh
-$ slctl plugin install github.com/softleader/slctl-whereis --rm
+$ slctl plugin install github.com/softleader/slctl-whereis -f
 ```
 
 ## Building Plugins
