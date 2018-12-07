@@ -21,7 +21,7 @@ $ slctl home --home /some/where/else
 > They are part of the operating environment in which a process runs. For example, a running process can query the value of the TEMP environment variable to discover a suitable location to store temporary files, or the HOME or USERPROFILE variable to find the directory structure owned by the user running the process.
 
 
-## macOS
+### macOS
 
 1. Find out if you're using Bash or ZSH by running the command `echo $SHELL` in your Terminal.
 
@@ -36,7 +36,7 @@ $ slctl home --home /some/where/else
 *The tilde character `~` means your home folder and translates into `/Users/yourusername`.*
 
 
-## Linux
+### Linux
 
 1. Find out if you're using Bash or ZSH by running the command `echo $SHELL` in your Terminal.
 
@@ -51,15 +51,15 @@ $ slctl home --home /some/where/else
 *The tilde character `~` means your home folder and translates into `/home/yourusername`.*
 
 
-## Windows
+### Windows
 
-### Windows 7 and 8
+#### Windows 7 and 8
 
 1. Open `cmd.exe`
 
 2. Type `setx FOO bar`. This will add an environment variable named FOO with the value of bar.
 
-### Alternative (without command line and for older Windows)
+#### Alternative (without command line and for older Windows)
 
 1. Right-click on the Computer icon on your desktop or start-menu and choose the Properties menu item.
 
@@ -74,7 +74,7 @@ $ slctl home --home /some/where/else
 
 5. In the `New User Variable` box you can add an environment variable name and value.
 
-### Use one of these small, free tools
+#### Use one of these small, free tools
 
 1. [NVM#](http://www.codeproject.com/Articles/1045296/NVMSharp) - For Windows 10 only, but supports the new environment variable extensions for Windows 10.
 
