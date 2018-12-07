@@ -88,7 +88,7 @@ github:
 
 ### Plugin Templates
 
-Plugin 本身沒有撰寫的語言限制, slctl 推薦並預設產生 golang 的範本, 選擇不同撰寫語言時, 需注意該語言本身的限制: 如執行 java plugin 的 runtime 必須有 JVM
+Plugin 本身沒有撰寫的語言限制, slctl 推薦並預設產生 golang 的範本, 選擇不同撰寫語言時, 需注意該語言本身的限制: 如執行 java plugin 的 runtime 必須有 JRE
 
 slctl 已內含了幾種語言的範本, 使用 `--lang` 來指定產生語言範本
 
