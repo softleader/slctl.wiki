@@ -14,7 +14,7 @@ $ slctl home
 
 ## Change home path
 
-設定系統變數 `SL_HOME` 將改變 slctl 的 global home path, 依照不同的作業系統有不同的設定, 請參考 [Set system variables](#set-system-variables) 設置, 你也可以在執行任何 slctl command 時, 多傳入 `--home` 指定**當前** command 的 home path (Overrides *$SL_HOME*) 
+設定系統變數 `SL_HOME` 將改變 slctl 的 global home path, 依照不同的作業系統有不同的設定, 請參考 [Set system variables](#set-system-variables) 設置, 你也可以在執行任何 slctl command 時, 多傳入 `--home` 指定**當下** command 的 home path (Overrides *$SL_HOME*) 
 
 ```sl
 $ slctl home --home /some/where/else
