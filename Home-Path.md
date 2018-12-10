@@ -33,8 +33,4 @@ $ slctl home --home /some/where/else
 ### Unix-based Operating System (Linux, Solaris and Mac OS)
 
 1. Find out if you're using *Bash* or *ZSH* by running the command `echo $SHELL` in your Terminal.
-1. Exporting *SL_HOME* in your shell config (`~/.bashrc` or `~/.zshrc`), e.g.
-
-```
-export SL_HOME=/.sl
-```
+1. Exporting *SL_HOME* in your shell config (`~/.bashrc` or `~/.zshrc`), e.g. `export SL_HOME=/.sl`
