@@ -112,6 +112,13 @@ nodejs
 ...
 ```
 
+Slctl 預設會在當前目錄下, 建立一個名為 Plugin 名稱的目錄, 並將範本產生在該目錄中
+可以傳入 `--output` 來指定 Plugin 的產生目錄
+
+```sh
+$ slctl plugin create foo -o /path/to/plugin-dir
+```
+
 ## Environment Variables
 
 Slctl 在執行 plugin 時, 會將以下環境變數設置到系統變數中, 讓不同語言的 plugin 都可以從中取出:
