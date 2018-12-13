@@ -57,7 +57,7 @@ $ slctl plugin install github.com/softleader/slctl-whereis -f
 
 ## Upgrading Plugins
 
-Upgrade plugin which installed from GitHub
+Upgrade plugin which installed from GitHub Repo
 
 ```sh
 $ slctl plugin upgrade NAME...
