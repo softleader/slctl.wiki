@@ -55,6 +55,33 @@ $ slctl plugin install github.com/softleader/slctl-whereis --tag 1.0.0 --asset 2
 $ slctl plugin install github.com/softleader/slctl-whereis -f
 ```
 
+## Upgrading Plugins
+
+Upgrade plugin which installed from GitHub
+
+```sh
+$ slctl plugin upgrade NAME...
+```
+
+*NAME* 可傳入指定要更新的 Plugin 完整名稱 (一或多個, 以空白區隔); 反之更新全部
+
+```sh
+$ slctl plugin upgrade
+$ slctl plugin upgrade slctl-whereis
+```
+
+傳入 `--tag` 可以指定要更新的 release 版本
+
+```sh
+$ slctl plugin upgrade slctl-whereis --tag 1.0.0
+```
+
+傳入 `--tag` 及 `--asset` 可以指定要更新的 release 版本以及要下載第幾個 asset 檔案 (從 0 開始)
+
+```sh
+$ slctl plugin upgrade slctl-whereis --tag 1.0.0 --asset 2
+```
+
 ## Building Plugins
 
 Plugin 的根目錄下必須有一份 `metadata.yaml` 檔案來描述該 Plugin 的相關資訊, 包含:
