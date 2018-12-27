@@ -181,7 +181,7 @@ Slctl 會依照當前 [Home Path](https://github.com/softleader/slctl/wiki/Home-
 Slctl 會將 Mount Volume 的路徑以 `$SL_PLUGIN_MOUNT` 變數存放, 以 golang 語言為例:
 
 ```go
-mount, found := os.LookupEnv(")
+mount, found := os.LookupEnv("SL_PLUGIN_MOUNT")
 if !found {
 	return errors.New("$SL_PLUGIN_MOUNT not found")
 }
