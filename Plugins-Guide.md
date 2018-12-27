@@ -157,14 +157,17 @@ Slctl 在執行 plugin 時, 會將以下環境變數設置到系統變數中, �
 
 ```sh
 $ slctl plugin envs
-SL_PLUGIN
-SL_HOME
-SL_VERBOSE
-SL_OFFLINE
-SL_TOKEN
-SL_PLUGIN_NAME
-SL_PLUGIN_DIR
-SL_BIN
+SL_PLUGIN_DIR=~/.sl/plugins/foo
+SL_PLUGIN_MOUNT=~/.sl/mounts/foo
+SL_PLUGIN=~/.sl/plugins
+SL_VERBOSE=false
+SL_CLI=slctl
+SL_VERSION=<version.of.slctl>
+SL_HOME=~/.sl/
+SL_OFFLINE=false
+SL_TOKEN=<github.token>
+SL_PLUGIN_NAME=foo
+SL_BIN=slctl
 ...
 ```
 
