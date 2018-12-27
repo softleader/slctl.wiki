@@ -6,7 +6,7 @@ Slctl 有完整的 plugin 系統以延伸開發更多的功能, 包含許多優�
 
 ## Stateless Plugins
 
-Slctl 建議將 Plugin 設計為 Stateless, 也就本身無狀態的. 若需要儲存資料或狀態, 則必須考慮到日後升級 Plugin 時的資料轉移.
+Slctl 建議將 Plugin 設計為 Stateless, 也就本身無狀態的. 若需要儲存資料或狀態, 儲存的位置請參考 [Mount Volume](#mount-volume) 章節, 但必須考慮到日後升級 Plugin 時的資料轉移.
 
 ## Installing a Plugin
 
@@ -171,6 +171,24 @@ SL_BIN=slctl
 ...
 ```
 
+## Mount Volume
+
+Slctl 會依照當前 [Home Path](https://github.com/softleader/slctl/wiki/Home-Path) 的設定, 分派一個 Mount Volume 給該 Plugin 使用, Slctl 會保證:
+
+- Mount Volume 資料夾一定會存在
+- Mount Volume 會一直保留, 不會因為移除 Plugin 而遭到刪除
+
+Slctl 會將 Mount Volume 的路徑以 `$SL_PLUGIN_MOUNT` 變數存放, 以 golang 語言為例:
+
+```go
+mount, found := os.LookupEnv(")
+if !found {
+	return errors.New("$SL_PLUGIN_MOUNT not found")
+}
+```
+
+Mount Volume 的路徑會 Plugin Name 作區分, 也就是不同版本之間將使用同個 Mount Value, 因此 Plugin 版本更新時一定要考慮到資料的更新
+
 ## Global Flags
 
 執行 plugin 時, global flags 會被 slctl 擷取掉而 *不會* 傳給 plugin, 可以透過 `plugin flags` 查看 flags 清單:
@@ -184,4 +202,4 @@ $ slctl plugin flags
 ...
 ```
 
-若將 `metadata.yaml` 中的 `ignoreGlobalFlags` 設為 true, 則 slctl 不會做任何的截取而是將 flags 完整的傳入 plugin 中
+若將 `metadata.yaml` 中的 `ignoreGlobalFlags` 設為 true, 則 slctl 不會做任何的截取而是將 flags 完整的傳入 plugin 中-
