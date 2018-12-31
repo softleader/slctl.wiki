@@ -28,7 +28,7 @@ $ make test
 
 ## Sandbox
 
-Slctl 會使用 Docker 開啟 alpine 環境, 並將執行檔編譯好放入 container 中, 你可以在其中測試並不用擔會干擾當前的環境
+Slctl 會使用 Docker 開啟 [Alpine](https://hub.docker.com/_/alpine/) 環境, 並將執行檔編譯好放入 container 中, 你可以在其中測試並不用擔會干擾當前的環境
 
 ```sh
 $ make sanbox
