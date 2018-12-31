@@ -4,7 +4,7 @@ Slctl 是使用 [Go](https://golang.org/) 寫的, 需要事先安裝好:
 - git - 程式碼管理
 - make - For easy build (Optional)
 - Docker For Sandbox testing (Optional)
-
+- [GoReleaser](https://goreleaser.com/) - 包版工具 (Optional)
 ## 環境建置
 
 下載 Source:
