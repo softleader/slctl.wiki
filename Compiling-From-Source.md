@@ -1,5 +1,3 @@
-## 環境建置
-
 Slctl 是使用 [Go](https://golang.org/) 寫的, 需要事先安裝好:
 
 - Go 1.11+
@@ -7,7 +5,9 @@ Slctl 是使用 [Go](https://golang.org/) 寫的, 需要事先安裝好:
 - make - For easy build (Optional)
 - Docker For clean test env (Optional)
 
-首先先下載 Source:
+## 環境建置
+
+下載 Source:
 
 ```sh
 $ git clone git@github.com:softleader/slctl.git
