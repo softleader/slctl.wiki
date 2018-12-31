@@ -33,4 +33,10 @@ $ make test
 ```sh
 $ make sanbox
 ```
+
+## Dry run Release
+
+```sh
+$ make dist
+```
 
