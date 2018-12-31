@@ -36,6 +36,8 @@ $ make sanbox
 
 ## Dry run Release
 
+Dry run 可以模擬真實的 release, 包出各個 OS 版本的執行檔
+
 ```sh
 $ make dist
 ```
