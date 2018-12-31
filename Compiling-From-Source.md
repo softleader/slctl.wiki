@@ -25,3 +25,12 @@ $ make bootstrap
 ```sh
 $ make test
 ```
+
+## Sandbox
+
+Slctl 會使用 Docker 開啟 alpine 環境, 並將執行檔編譯好放入 container 中, 你可以在 container 中進行所有測試並不會干擾當前的環境
+
+```sh
+$ make sanbox
+```
+
