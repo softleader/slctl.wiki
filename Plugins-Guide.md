@@ -206,10 +206,10 @@ Mount Volume 的路徑會 Plugin Name 作區分, 也就是不同版本之間將�
 Slctl 提供了指令可以移除 Plugin 的 Mount Volume, 你可以視為將 Plugin 還原至初始狀態:
 
 ```sh
-$ slctl plugin unmount PLUGIN_NAME
+$ slctl plugin umount PLUGIN_NAME
 ```
 
-使用前請注意: Unmount 指令不可逆
+使用前請注意: `umount` 指令不可逆
 
 ## Global Flags
 
