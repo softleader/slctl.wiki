@@ -91,7 +91,7 @@ $ slctl plugin upgrade whereis --tag 1.0.0 --asset 2
 傳入 `--dry-run` 可以模擬真實的 upgrade, 但不會真的影響當前的配置, 通常可以用來檢查 plugin 是否有新版的再決定是否安裝 
 
 ```sh
-$ slctl plugin upgrade whereis --dry-run
+$ slctl plugin upgrade --dry-run
 ```
 
 ## Building Plugins
