@@ -55,6 +55,12 @@ $ slctl plugin install github.com/softleader/slctl-whereis --tag 1.0.0 --asset 2
 $ slctl plugin install github.com/softleader/slctl-whereis -f
 ```
 
+傳入 `--dry-run` 可以模擬真實的 install, 但不會真的影響當前的配置 
+
+```sh
+$ slctl plugin install github.com/softleader/slctl-whereis -f --dry-run
+```
+
 ## Upgrading Plugins
 
 Upgrade plugin which installed from GitHub Repo
@@ -67,19 +73,25 @@ $ slctl plugin upgrade NAME...
 
 ```sh
 $ slctl plugin upgrade
-$ slctl plugin upgrade slctl-whereis
+$ slctl plugin upgrade whereis
 ```
 
 傳入 `--tag` 可以指定要更新的 release 版本
 
 ```sh
-$ slctl plugin upgrade slctl-whereis --tag 1.0.0
+$ slctl plugin upgrade whereis --tag 1.0.0
 ```
 
 傳入 `--tag` 及 `--asset` 可以指定要更新的 release 版本以及要下載第幾個 asset 檔案 (從 0 開始)
 
 ```sh
-$ slctl plugin upgrade slctl-whereis --tag 1.0.0 --asset 2
+$ slctl plugin upgrade whereis --tag 1.0.0 --asset 2
+```
+
+傳入 `--dry-run` 可以模擬真實的 upgrade, 但不會真的影響當前的配置, 通常可以用來檢查 plugin 是否有新版的再決定是否安裝 
+
+```sh
+$ slctl plugin upgrade whereis --dry-run
 ```
 
 ## Building Plugins
