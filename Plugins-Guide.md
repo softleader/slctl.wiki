@@ -201,6 +201,16 @@ if !found {
 
 Mount Volume 的路徑會 Plugin Name 作區分, 也就是不同版本之間將使用相同的 Mount Volume, 因此 Plugin 版本更新時一定要考慮到資料的更新
 
+### Unmount
+
+Slctl 提供了指令可以移除 Plugin 的 Mount Volume, 你可以視為將 Plugin 還原至初始狀態:
+
+```sh
+$ slctl plugin unmount PLUGIN_NAME
+```
+
+使用前請注意: Unmount 指令不可逆
+
 ## Global Flags
 
 執行 plugin 時, global flags 會被 slctl 擷取掉而 *不會* 傳給 plugin, 可以透過 `plugin flags` 查看 flags 清單:
