@@ -1,4 +1,4 @@
-Slctl bash 或 zsh 的自動補齊指令:
+Slctl 可以產生 bash 或 zsh 的自動補齊指令, 讓你輸入指令時按下 tab 就可以獲得提示:
 
 ```sh
 $ slctl completion bash  # for bash users
