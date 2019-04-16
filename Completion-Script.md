@@ -1,4 +1,4 @@
-Slctl 支援產生 bash 或 zsh 的自動補齊指令:
+Slctl bash 或 zsh 的自動補齊指令:
 
 ```sh
 $ slctl completion bash  # for bash users
