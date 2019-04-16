@@ -199,7 +199,7 @@ if !found {
 }
 ```
 
-Mount Volume 的路徑會 Plugin Name 作區分, 也就是不同版本之間將使用相同的 Mount Volume, 因此 Plugin 版本更新時一定要考慮到資料的更新
+Mount Volume 的路徑只會以 Plugin Name 作區分, 也就是同個 Plugin Name 在不同版本之間將會使用相同的 Mount Volume, 因此 Plugin 版本更新時一定要考慮到資料的更新
 
 ### Umount
 
