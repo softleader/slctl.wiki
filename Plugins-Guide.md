@@ -159,7 +159,7 @@ $ slctl plugin create foo -o /path/to/plugin-dir
 
 ## Environment Variables
 
-Slctl 在執行 plugin 時, 會將以下環境變數設置到系統變數中, 讓不同語言的 plugin 都可以從中取出:
+Slctl 在執行 plugin 時, 會將以下環境變數設置到系統變數中, 讓不同語言的 plugin 都可以從中取出, 如:
 
 - *golang* - `os.LookupEnv("SL_TOKEN")` 
 - *java* - `System.getenv("SL_TOKEN")`
@@ -187,8 +187,8 @@ SL_BIN=slctl
 
 Slctl 會依照當前 [Home Path](https://github.com/softleader/slctl/wiki/Home-Path) 的設定, 分派一個 Mount Volume 給該 Plugin 使用, Slctl 會保證:
 
-- Mount Volume 資料夾一定會存在
-- Mount Volume 會一直保留, 不會因為移除 Plugin 而遭到刪除
+- Mount Volume 在執行的當下一定會存在
+- Mount Volume 不會因為移除 Plugin 而遭到刪除
 
 Slctl 會將 Mount Volume 的路徑以 `$SL_PLUGIN_MOUNT` 變數存放, 以 golang 語言為例:
 
