@@ -10,11 +10,11 @@ $ slctl home
 /Users/matt/.sl
 ```
 
-**home path 不允許包含任何空白** (windows 7 的使用者請特別注意), 可以參考 [Change Home Path](#change-home-path) 來做調整
+**home path 不允許包含任何空白** (windows 7 的使用者請特別注意), 可以參考下一章節來做調整: [Change Home Path](#change-home-path)
 
 ## Change Home Path
 
-設定系統變數 `SL_HOME` 將改變 slctl 的 global home path, 依照不同的作業系統有不同的設定, 請參考 [Set System Variables](#set-system-variables) 設置, 你也可以在執行任何 slctl command 時, 多傳入 `--home` 指定**當下** command 的 home path (Overrides *$SL_HOME*) 
+設定系統變數 `SL_HOME` 將改變 slctl 的 global home path, 依照不同的作業系統有不同的設定, 請參考 [Set System Variables](#set-system-variables) 設置, 你也可以在執行任何 slctl command 時, 傳入 `--home` 指定**當下** command 的 home path (Overrides *$SL_HOME*) 
 
 ```sl
 $ slctl home --home /some/where/else
