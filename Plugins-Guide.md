@@ -224,4 +224,4 @@ $ slctl plugin flags
 ...
 ```
 
-執行 plugin 時, global flags 預設***不會***傳給 plugin, 若 plugin 將 `metadata.yaml` 中的 `ignoreGlobalFlags` 設為 true, 則 slctl 會將所有 flags 完整的傳入 plugin 中
+執行 plugin 時, global flags 預設**不會**傳給 plugin, 若 plugin 將 `metadata.yaml` 中的 `ignoreGlobalFlags` 設為 true, 則 slctl 會將所有 flags 完整的傳入 plugin 中
