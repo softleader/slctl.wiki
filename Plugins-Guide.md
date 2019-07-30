@@ -213,7 +213,7 @@ $ slctl plugin umount PLUGIN_NAME
 
 ## Global Flags
 
-執行 plugin 時, global flags 會被 slctl 擷取掉而 *不會* 傳給 plugin, 可以透過 `plugin flags` 查看 flags 清單:
+執行 slctl 時, 有些 flag 會優先被 slctl 使用, 我們稱這些為 global flags, 執行 `plugin flags` 會列出 global flags 清單:
 
 ```sh
 $ slctl plugin flags
@@ -224,4 +224,4 @@ $ slctl plugin flags
 ...
 ```
 
-若將 `metadata.yaml` 中的 `ignoreGlobalFlags` 設為 true, 則 slctl 不會做任何的截取而是將 flags 完整的傳入 plugin 中-
+執行 plugin 時, global flags 預設***不會***傳給 plugin, 若 plugin 將 `metadata.yaml` 中的 `ignoreGlobalFlags` 設為 true, 則 slctl 會將所有 flags 完整的傳入 plugin 中
