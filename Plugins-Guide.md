@@ -61,6 +61,8 @@ $ slctl plugin install github.com/softleader/slctl-whereis -f
 $ slctl plugin install github.com/softleader/slctl-whereis -f --dry-run
 ```
 
+> Read more about [SoftLeader Official Plugins](https://github.com/softleader/slctl/wiki/Official-Plugins)
+
 ## Upgrading Plugins
 
 Upgrade plugin which installed from GitHub Repo
