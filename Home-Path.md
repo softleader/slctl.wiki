@@ -1,13 +1,13 @@
-Slctl 預設使用 `${user.home}/.sl` 作為 home path, 用來存放 slctl 使用到的檔案, 如 configs, plugins 等:
+Slctl 預設使用 `${user.home}/.config/slctl` 作為 home path, 用來存放 slctl 使用到的檔案, 如 configs, plugins 等:
 
-- *Unix/MacOS* - `~/.m2`
-- *Windows 10* - `C:/Users/<username>/.sl`
+- *Unix/MacOS* - `~/.config/slctl`
+- *Windows 10* - `C:/Users/<username>/.config/slctl`
 
 可以使用 `slctl home` 查看當前的 home path:
 
 ```sh
 $ slctl home
-/Users/matt/.sl
+/Users/matt/.config/slctl
 ```
 
 **home path 不允許包含任何空白** (windows 7 的使用者請特別注意), 可以參考下一章節來做調整: [Change Home Path](#change-home-path)
@@ -30,7 +30,7 @@ $ slctl home --home /some/where/else
 1. Open system properties
 1. Select the "*Advanced*" tab, and the "*Environment Variables*" button
 1. Click the first "*New...*" button.
-1. Set *SL_HOME* to the location of your slctl home. e.g. `C:\.sl`
+1. Set *SL_HOME* to the location of your slctl home. e.g. `C:\.config/slctl`
 
 ### Unix-based Operating System (Linux, Solaris and Mac OS)
 
@@ -38,5 +38,5 @@ $ slctl home --home /some/where/else
 1. Exporting *SL_HOME* in your shell config (`~/.bashrc` or `~/.zshrc`), e.g. 
 
 ```sh
-export SL_HOME=/.sl
+export SL_HOME=/.config/slctl
 ```
