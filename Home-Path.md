@@ -32,7 +32,7 @@ $ slctl home --home /some/where/else
 1. Open system properties
 1. Select the "*Advanced*" tab, and the "*Environment Variables*" button
 1. Click the first "*New...*" button.
-1. Set *SL_HOME* to the location of your slctl home. e.g. `C:\.config/slctl`
+1. Set *SL_HOME* to the location of your slctl home. e.g. `C:\.config\slctl`
 
 ### Unix-based Operating System (Linux, Solaris and Mac OS)
 
