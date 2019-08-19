@@ -3,6 +3,8 @@ Slctl 預設使用 `${user.home}/.config/slctl` 作為 home path, 用來存放 s
 - *Unix/MacOS* - `~/.config/slctl`
 - *Windows 10* - `C:/Users/<username>/.config/slctl`
 
+> 在 slctl *3.6.x* 版本之前預設的 home 是 `~/.sl`, 升級 *3.7.x* 之後就會自動的幫你搬移目錄
+
 可以使用 `slctl home` 查看當前的 home path:
 
 ```sh
